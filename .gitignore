@@ -74,3 +74,5 @@ env/
 # Ignore hidden IDE settings
 .vscode/
 .idea/
+*.csv
+*.xml
