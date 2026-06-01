@@ -53,3 +53,24 @@ cmake-build-release/
 
 # Ignore local cache used by e.g. clangd
 .cache/
+
+
+
+# --- Custom ignores for clean GitHub upload ---
+
+# Ignore the entire build directory (Compiled binaries)
+build/
+
+# Ignore CMake and modern ns-3 wrapper caches
+cmake-cache/
+.cmake/
+compile_commands.json
+
+# Ignore Python virtual environments
+venv/
+.venv/
+env/
+
+# Ignore hidden IDE settings
+.vscode/
+.idea/
